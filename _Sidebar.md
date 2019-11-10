@@ -1,7 +1,7 @@
 # Table of contents
 
-[Home](https://github.com/jkglasbrenner/spyns/wiki)
+- [Home](https://github.com/jkglasbrenner/spyns/wiki)
 
-## templates
+## Templates
 
-* [Requirements page](https://github.com/jkglasbrenner/spyns/wiki/Template:-Requirements-page)
+- [Requirements page](https://github.com/jkglasbrenner/spyns/wiki/Template:-Requirements-page)
